@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện ảnh tương tác</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Thư viện ảnh tương tác</h1>
+        <p>Di chuột hoặc dùng phím Tab để xem ảnh kích thước lớn.</p>
+    </header>
+
+    <!-- Khung hiển thị ảnh lớn / văn bản thông báo -->
+    <main>
+        <div id="image" aria-live="polite">
+            Rê chuột hoặc Focus (Tab) vào một hình ảnh bên dưới để hiển thị ở đây.
+        </div>
+
+        <!-- Danh sách 6 hình ảnh -->
+        <div class="gallery">
+            <img class="preview" 
+                 alt="Mô tả hình ảnh 1" 
+                 src="https://picsum.photos/id/10/200/150" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Mô tả hình ảnh 2" 
+                 src="https://picsum.photos/id/20/200/150" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Mô tả hình ảnh 3" 
+                 src="https://picsum.photos/id/30/200/150" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Mô tả hình ảnh 4" 
+                 src="https://picsum.photos/id/40/200/150" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Mô tả hình ảnh 5" 
+                 src="https://picsum.photos/id/50/200/150" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 alt="Mô tả hình ảnh 6" 
+                 src="https://picsum.photos/id/60/200/150" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
